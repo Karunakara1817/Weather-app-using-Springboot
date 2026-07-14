@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+
+    min-height:100vh;
+
+    color:white;
+}
+
+/* Navbar */
+
+.navbar{
+
+    background:#0d47a1 !important;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+/* Dashboard */
+
+.dashboard{
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    margin-top:30px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+/* Main Weather */
+
+.weather-icon{
+
+    font-size:90px;
+
+    color:#FFD54F;
+
+}
+
+.temperature{
+
+    font-size:70px;
+
+    font-weight:bold;
+
+    color:#fff;
+
+}
+
+.description{
+
+    color:#f1f1f1;
+
+    font-size:22px;
+
+}
+
+/* Cards */
+
+.weather-card{
+
+    background:white;
+
+    color:#333;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.weather-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* Card Icons */
+
+.weather-card i{
+
+    font-size:40px;
+
+    margin-bottom:15px;
+
+}
+
+.weather-card:nth-child(1) i{
+
+    color:#ff5722;
+
+}
+
+.weather-card:nth-child(2) i{
+
+    color:#2196f3;
+
+}
+
+.weather-card:nth-child(3) i{
+
+    color:#4caf50;
+
+}
+
+.weather-card:nth-child(4) i{
+
+    color:#9c27b0;
+
+}
+
+/* Values */
+
+.weather-card h4{
+
+    color:#0d6efd;
+
+    font-weight:bold;
+
+}
+
+/* Button */
+
+.btn-warning{
+
+    background:#FFC107;
+
+    border:none;
+
+    color:#000;
+
+    font-weight:bold;
+
+    border-radius:30px;
+
+    padding:12px 35px;
+
+    transition:.3s;
+
+}
+
+.btn-warning:hover{
+
+    background:#ff9800;
+
+    transform:scale(1.05);
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:white;
+
+}

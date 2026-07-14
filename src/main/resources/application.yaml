@@ -1,0 +1,14 @@
+    spring:
+      application:
+        name: weather-app
+
+      thymeleaf:
+        cache: false
+
+    server:
+      port: 8080
+
+    weather:
+      api:
+        key: "885b641f3a387acc52f7de438d1dd062"
+        url: https://api.openweathermap.org/data/2.5/weather
